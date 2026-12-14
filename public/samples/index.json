@@ -1,0 +1,14 @@
+[
+  {
+    "file": "ism.json",
+    "label": "اسم (تیسری)"
+  },
+  {
+    "file": "mutazad.json",
+    "label": "متضاد الفاظ (تیسری)"
+  },
+  {
+    "file": "zameer.json",
+    "label": "ضمیر (چوتھی)"
+  }
+]

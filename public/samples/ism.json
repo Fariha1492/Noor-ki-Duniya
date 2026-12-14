@@ -1,0 +1,211 @@
+{
+  "comic": {
+    "title": "علی اور ناموں کی تلاش",
+    "concept": "اسم",
+    "concept_en": "Noun",
+    "grade": 3,
+    "explanation": "کسی شخص، جگہ، چیز یا جانور کے نام کو [[اسم]] کہتے ہیں۔",
+    "characters": [
+      {
+        "id": "ali",
+        "name": "علی",
+        "kind": "boy",
+        "color": "blue"
+      },
+      {
+        "id": "sana",
+        "name": "ثنا",
+        "kind": "girl",
+        "color": "pink"
+      },
+      {
+        "id": "noor",
+        "name": "نور",
+        "kind": "noor",
+        "color": "yellow"
+      },
+      {
+        "id": "mother",
+        "name": "امی",
+        "kind": "mother",
+        "color": "teal"
+      }
+    ],
+    "panels": [
+      {
+        "scene": "classroom",
+        "cast": [
+          {
+            "id": "noor",
+            "mood": "happy"
+          },
+          {
+            "id": "ali",
+            "mood": "thinking"
+          }
+        ],
+        "props": [
+          "book",
+          "pencil"
+        ],
+        "dialogue": [
+          {
+            "speaker": "noor",
+            "text": "آج ہم [[اسم]] سیکھیں گے۔ اسم کسی چیز کا نام ہوتا ہے۔"
+          },
+          {
+            "speaker": "ali",
+            "text": "نام؟ چلیں، ہم ناموں کو ڈھونڈتے ہیں!"
+          }
+        ],
+        "caption": ""
+      },
+      {
+        "scene": "park",
+        "cast": [
+          {
+            "id": "sana",
+            "mood": "happy"
+          },
+          {
+            "id": "ali",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          "tree",
+          "bird",
+          "ball"
+        ],
+        "dialogue": [
+          {
+            "speaker": "sana",
+            "text": "دیکھو! یہ [[درخت]] ہے اور یہ [[چڑیا]]۔"
+          },
+          {
+            "speaker": "ali",
+            "text": "اور یہ میری [[گیند]] ہے!"
+          }
+        ],
+        "caption": ""
+      },
+      {
+        "scene": "home",
+        "cast": [
+          {
+            "id": "mother",
+            "mood": "happy"
+          },
+          {
+            "id": "ali",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          "cat",
+          "cup",
+          "chair"
+        ],
+        "dialogue": [
+          {
+            "speaker": "mother",
+            "text": "یہ [[بلی]] ہے، یہ [[کرسی]] ہے اور یہ [[پیالی]]۔"
+          },
+          {
+            "speaker": "ali",
+            "text": "میں [[علی]] ہوں اور آپ میری [[امی]] ہیں!"
+          }
+        ],
+        "caption": "ہر چیز کا ایک نام ہوتا ہے۔"
+      },
+      {
+        "scene": "classroom",
+        "cast": [
+          {
+            "id": "noor",
+            "mood": "happy"
+          },
+          {
+            "id": "sana",
+            "mood": "thinking"
+          }
+        ],
+        "props": [
+          "book"
+        ],
+        "dialogue": [
+          {
+            "speaker": "noor",
+            "text": "شخص، جگہ، چیز اور جانور کے نام [[اسم]] ہیں۔"
+          }
+        ],
+        "caption": "[[اسم]] یعنی نام۔"
+      },
+      {
+        "scene": "school_ground",
+        "cast": [
+          {
+            "id": "noor",
+            "mood": "happy"
+          },
+          {
+            "id": "ali",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          "ball",
+          "bag"
+        ],
+        "dialogue": [
+          {
+            "speaker": "noor",
+            "text": "[[کتاب]]، [[علی]]، [[بلی]] اور [[درخت]]: سب اسم ہیں! شاباش!"
+          },
+          {
+            "speaker": "ali",
+            "text": "واہ! اب میں ہر نام پہچان سکتا ہوں!"
+          }
+        ],
+        "caption": ""
+      }
+    ],
+    "key_points": [
+      "اسم کسی شخص، جگہ، چیز یا جانور کا نام ہوتا ہے۔",
+      "مثالیں: علی (شخص)، درخت (چیز)، بلی (جانور)۔"
+    ],
+    "quiz": [
+      {
+        "question": "ان میں سے اسم کون سا ہے؟",
+        "options": [
+          "دوڑنا",
+          "کتاب",
+          "اچھا"
+        ],
+        "answer_index": 1,
+        "explanation": "کتاب ایک چیز کا نام ہے، اس لیے یہ اسم ہے۔"
+      },
+      {
+        "question": "اسم کسے کہتے ہیں؟",
+        "options": [
+          "کام کرنے کو",
+          "رنگ بتانے والے لفظ کو",
+          "کسی کے نام کو"
+        ],
+        "answer_index": 2,
+        "explanation": "کسی شخص، جگہ، چیز یا جانور کے نام کو اسم کہتے ہیں۔"
+      },
+      {
+        "question": "اس جملے میں جانور کا نام کون سا ہے: «بلی دودھ پیتی ہے»؟",
+        "options": [
+          "پیتی",
+          "بلی",
+          "ہے"
+        ],
+        "answer_index": 1,
+        "explanation": "بلی ایک جانور کا نام ہے، اس لیے یہی اسم ہے۔"
+      }
+    ]
+  },
+  "meta": null
+}

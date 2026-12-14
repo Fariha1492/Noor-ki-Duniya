@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Art library · Noor ki Duniya</title>
+  <style>
+    body { margin: 0; padding: 24px; font: 14px/1.4 system-ui, sans-serif; background: #fff8e7; color: #1f2a44; }
+    h1 { margin: 0 0 4px; font-size: 22px; }
+    h2 { margin: 28px 0 10px; font-size: 16px; border-bottom: 2px solid #1f2a44; padding-bottom: 4px; }
+    p { margin: 0 0 8px; max-width: 70ch; }
+    .grid { display: grid; gap: 12px; }
+    .scenes { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+    .props { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+    .people { grid-template-columns: repeat(5, minmax(80px, 1fr)); max-width: 760px; }
+    figure { margin: 0; text-align: center; }
+    figure svg { width: 100%; height: auto; display: block; border: 2px solid #1f2a44; border-radius: 6px; background: #fff; }
+    .props svg, .people svg { background: #fffdf5; }
+    figcaption { font-size: 12px; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Art library</h1>
+  <p>Everything the AI is allowed to pick from. The model never draws; it only chooses names from these lists, and this code draws them.</p>
+  <h2>Scenes</h2><div id="scenes" class="grid scenes"></div>
+  <h2>Characters (kind × mood)</h2><div id="people" class="grid people"></div>
+  <h2>Props</h2><div id="props" class="grid props"></div>
+  <script src="vocab.js"></script>
+  <script src="scenes.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>

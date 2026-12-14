@@ -1,0 +1,92 @@
+{
+ "ext": "webp",
+ "scenes": [
+  "classroom",
+  "farm",
+  "garden",
+  "home",
+  "kitchen",
+  "library",
+  "market",
+  "park",
+  "river",
+  "school_ground",
+  "street"
+ ],
+ "chars": {
+  "boy": [
+   "neutral",
+   "happy",
+   "surprised",
+   "thinking",
+   "sad"
+  ],
+  "girl": [
+   "neutral",
+   "happy",
+   "surprised",
+   "thinking",
+   "sad"
+  ],
+  "teacher": [
+   "neutral",
+   "happy",
+   "surprised",
+   "thinking",
+   "sad"
+  ],
+  "mother": [
+   "neutral",
+   "happy",
+   "surprised",
+   "thinking",
+   "sad"
+  ],
+  "father": [
+   "neutral",
+   "happy",
+   "surprised",
+   "thinking",
+   "sad"
+  ],
+  "noor": [
+   "neutral",
+   "happy",
+   "surprised",
+   "thinking",
+   "sad"
+  ]
+ },
+ "charAspect": {
+  "boy": 0.6071,
+  "girl": 0.6071,
+  "teacher": 0.5619,
+  "mother": 0.5143,
+  "father": 0.5786,
+  "noor": 0.6071
+ },
+ "props": {
+  "apple": 0.8945,
+  "bag": 0.8906,
+  "ball": 1.0,
+  "balloon": 0.4453,
+  "banana": 1.1082,
+  "bird": 1.1228,
+  "book": 1.3989,
+  "car": 1.8551,
+  "cat": 0.8047,
+  "chair": 0.6914,
+  "clock": 1.0,
+  "cup": 0.9414,
+  "dog": 0.8984,
+  "fish": 1.369,
+  "flower": 0.7266,
+  "house": 1.1429,
+  "kite": 0.668,
+  "mango": 0.875,
+  "pencil": 0.9727,
+  "table": 1.3474,
+  "tree": 0.8555,
+  "umbrella": 1.0323
+ }
+}

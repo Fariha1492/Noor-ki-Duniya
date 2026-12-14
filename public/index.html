@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نور کی دنیا · Noor ki Duniya</title>
+  <meta name="description" content="Noor ki Duniya: primary-level Urdu grammar lessons turned into AI-generated comic strips with quizzes, guided by Noor.">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-text">
+      <h1>نور کی دنیا <small lang="en" dir="ltr">Noor ki Duniya</small></h1>
+      <p class="lede">اردو قواعد کا کوئی سبق چنیں، نور اور اس کے دوست اسے تصویروں والی کہانی بنا دیں گے۔</p>
+      <p class="en" lang="en" dir="ltr">Urdu grammar lessons for grades 3–5, turned into comic strips by AI, with Noor as your guide: words and pictures working together.</p>
+    </div>
+    <div class="hello" id="hello">
+      <p class="noor-say">السلام علیکم! میں نور ہوں۔ آج ہم کون سا سبق کامک میں دیکھیں گے؟</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="maker" aria-labelledby="maker-h">
+      <h2 id="maker-h">کامک بنائیں <small lang="en" dir="ltr">Make a comic</small></h2>
+
+      <form id="make" autocomplete="off">
+        <fieldset class="grades">
+          <legend>جماعت</legend>
+          <label><input type="radio" name="grade" value="3" checked><span>تیسری</span></label>
+          <label><input type="radio" name="grade" value="4"><span>چوتھی</span></label>
+          <label><input type="radio" name="grade" value="5"><span>پانچویں</span></label>
+        </fieldset>
+
+        <div class="field">
+          <label for="concept">کون سا سبق؟</label>
+          <div id="chips" class="chips" role="group" aria-label="تجویز کردہ اسباق"></div>
+          <input id="concept" name="concept" type="text" maxlength="60" placeholder="یا اپنا موضوع لکھیں، مثلاً: اسم" required>
+        </div>
+
+        <div class="field">
+          <label for="theme">کہانی کا ماحول <span class="opt">(اختیاری)</span></label>
+          <input id="theme" name="theme" type="text" maxlength="40" placeholder="مثلاً: کرکٹ میچ، بازار، عید">
+        </div>
+
+        <div class="actions">
+          <button id="go" class="primary" type="submit">کامک بناؤ</button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <div class="examples">
+        <h3>بنی بنائی مثالیں <small lang="en" dir="ltr">Ready-made examples</small></h3>
+        <div id="examples" class="chips"></div>
+      </div>
+    </section>
+
+    <section id="result" class="result" aria-live="polite" hidden></section>
+  </main>
+
+  <footer class="foot" lang="en" dir="ltr">
+    Noor ki Duniya was built for the Gen AI in Education course. The story, quiz and word choices are written by Claude; the pictures are drawn from a fixed art library so every panel is consistent and safe for children.
+  </footer>
+
+  <script src="vocab.js"></script>
+  <script src="scenes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
