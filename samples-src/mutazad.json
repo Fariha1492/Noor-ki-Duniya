@@ -1,0 +1,88 @@
+{
+  "title": "الٹ پلٹ کا کھیل",
+  "concept": "متضاد الفاظ",
+  "concept_en": "Antonyms (Opposites)",
+  "explanation": "ایسے الفاظ جن کے معنی ایک دوسرے کے الٹ ہوں، [[متضاد]] الفاظ کہلاتے ہیں۔",
+  "characters": [
+    { "id": "bilal", "name": "بلال", "kind": "boy", "color": "green" },
+    { "id": "zainab", "name": "زینب", "kind": "girl", "color": "orange" },
+    { "id": "noor", "name": "نور", "kind": "noor", "color": "yellow" },
+    { "id": "mother", "name": "امی", "kind": "mother", "color": "red" }
+  ],
+  "panels": [
+    {
+      "scene": "classroom",
+      "cast": [{ "id": "noor", "mood": "happy" }, { "id": "bilal", "mood": "thinking" }],
+      "props": ["book"],
+      "dialogue": [
+        { "speaker": "noor", "text": "آج ہم الٹ معنی والے الفاظ سیکھیں گے۔" },
+        { "speaker": "bilal", "text": "جیسے [[بڑا]] کا الٹ [[چھوٹا]]!" }
+      ],
+      "caption": ""
+    },
+    {
+      "scene": "park",
+      "cast": [{ "id": "bilal", "mood": "happy" }, { "id": "zainab", "mood": "sad" }],
+      "props": ["tree", "ball"],
+      "dialogue": [
+        { "speaker": "bilal", "text": "میں [[خوش]] ہوں!" },
+        { "speaker": "zainab", "text": "اور میں [[اداس]] ہوں۔ میری گیند گم ہے۔" }
+      ],
+      "caption": "[[خوش]] کا الٹ [[اداس]]۔"
+    },
+    {
+      "scene": "kitchen",
+      "cast": [{ "id": "mother", "mood": "happy" }, { "id": "zainab", "mood": "surprised" }],
+      "props": ["cup"],
+      "dialogue": [
+        { "speaker": "mother", "text": "چائے [[گرم]] ہے اور پانی [[ٹھنڈا]] ہے۔" },
+        { "speaker": "zainab", "text": "[[گرم]] کا الٹ [[ٹھنڈا]]!" }
+      ],
+      "caption": ""
+    },
+    {
+      "scene": "river",
+      "cast": [{ "id": "zainab", "mood": "happy" }, { "id": "bilal", "mood": "thinking" }],
+      "props": ["bird", "fish"],
+      "dialogue": [
+        { "speaker": "zainab", "text": "چڑیا [[اوپر]] اڑ رہی ہے اور مچھلی [[نیچے]] ہے۔" },
+        { "speaker": "bilal", "text": "[[اوپر]] کا الٹ [[نیچے]]!" }
+      ],
+      "caption": ""
+    },
+    {
+      "scene": "classroom",
+      "cast": [{ "id": "noor", "mood": "happy" }, { "id": "bilal", "mood": "happy" }, { "id": "zainab", "mood": "happy" }],
+      "props": ["book"],
+      "dialogue": [
+        { "speaker": "noor", "text": "شاباش! الٹ معنی والے الفاظ کو [[متضاد]] کہتے ہیں۔" },
+        { "speaker": "bilal", "text": "بڑا - چھوٹا، خوش - اداس، گرم - ٹھنڈا!" }
+      ],
+      "caption": ""
+    }
+  ],
+  "key_points": [
+    "الٹ معنی والے الفاظ کو متضاد کہتے ہیں۔",
+    "مثالیں: بڑا - چھوٹا، خوش - اداس، گرم - ٹھنڈا، اوپر - نیچے۔"
+  ],
+  "quiz": [
+    {
+      "question": "«خوش» کا متضاد کون سا ہے؟",
+      "options": ["اداس", "اچھا", "بڑا"],
+      "answer_index": 0,
+      "explanation": "خوش کا الٹ اداس ہے۔"
+    },
+    {
+      "question": "«گرم» کا متضاد کیا ہے؟",
+      "options": ["میٹھا", "ٹھنڈا", "لمبا"],
+      "answer_index": 1,
+      "explanation": "گرم کا الٹ ٹھنڈا ہے۔"
+    },
+    {
+      "question": "ان میں سے متضاد الفاظ کا جوڑا کون سا ہے؟",
+      "options": ["بڑا - موٹا", "اوپر - نیچے", "پانی - آب"],
+      "answer_index": 1,
+      "explanation": "اوپر اور نیچے کے معنی ایک دوسرے کے الٹ ہیں۔"
+    }
+  ]
+}

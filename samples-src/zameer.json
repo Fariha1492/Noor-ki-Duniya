@@ -1,0 +1,89 @@
+{
+  "title": "احمد، احمد، احمد!",
+  "concept": "ضمیر",
+  "concept_en": "Pronoun",
+  "explanation": "وہ لفظ جو اسم کی جگہ آئے، [[ضمیر]] کہلاتا ہے۔ جیسے: میں، ہم، تم، وہ، یہ۔",
+  "characters": [
+    { "id": "ahmed", "name": "احمد", "kind": "boy", "color": "red" },
+    { "id": "maryam", "name": "مریم", "kind": "girl", "color": "purple" },
+    { "id": "mother", "name": "امی", "kind": "mother", "color": "teal" },
+    { "id": "noor", "name": "نور", "kind": "noor", "color": "blue" }
+  ],
+  "panels": [
+    {
+      "scene": "home",
+      "cast": [{ "id": "ahmed", "mood": "thinking" }, { "id": "mother", "mood": "surprised" }],
+      "props": ["cup", "bag"],
+      "dialogue": [
+        { "speaker": "ahmed", "text": "[[احمد]] اٹھا۔ [[احمد]] نے ناشتہ کیا۔ [[احمد]] اسکول گیا۔" },
+        { "speaker": "mother", "text": "بیٹا! بار بار [[احمد]] کیوں کہہ رہے ہو؟" }
+      ],
+      "caption": ""
+    },
+    {
+      "scene": "classroom",
+      "cast": [{ "id": "noor", "mood": "happy" }, { "id": "ahmed", "mood": "thinking" }],
+      "props": ["book"],
+      "dialogue": [
+        { "speaker": "noor", "text": "اسم کی جگہ [[وہ]] کہہ سکتے ہیں: [[وہ]] اٹھا، [[وہ]] اسکول گیا۔" },
+        { "speaker": "ahmed", "text": "اب بات اچھی لگ رہی ہے!" }
+      ],
+      "caption": ""
+    },
+    {
+      "scene": "park",
+      "cast": [{ "id": "maryam", "mood": "happy" }, { "id": "ahmed", "mood": "happy" }],
+      "props": ["tree", "ball"],
+      "dialogue": [
+        { "speaker": "maryam", "text": "[[میں]] مریم ہوں اور [[تم]] احمد ہو۔" },
+        { "speaker": "ahmed", "text": "[[ہم]] دونوں دوست ہیں!" }
+      ],
+      "caption": "میں، تم اور ہم بھی ضمیر ہیں۔"
+    },
+    {
+      "scene": "garden",
+      "cast": [{ "id": "mother", "mood": "happy" }, { "id": "maryam", "mood": "surprised" }],
+      "props": ["flower", "tree"],
+      "dialogue": [
+        { "speaker": "mother", "text": "[[یہ]] پھول ہے اور [[وہ]] درخت ہے۔" },
+        { "speaker": "maryam", "text": "[[یہ]] پاس ہے اور [[وہ]] دور!" }
+      ],
+      "caption": ""
+    },
+    {
+      "scene": "classroom",
+      "cast": [{ "id": "noor", "mood": "happy" }, { "id": "maryam", "mood": "happy" }, { "id": "ahmed", "mood": "happy" }],
+      "props": ["book"],
+      "dialogue": [
+        { "speaker": "noor", "text": "[[ضمیر]] اسم کی جگہ آتا ہے: [[میں]]، [[ہم]]، [[تم]]، [[وہ]]، [[یہ]]۔" },
+        { "speaker": "ahmed", "text": "اب میں بار بار اپنا نام نہیں دہراؤں گا!" }
+      ],
+      "caption": ""
+    }
+  ],
+  "key_points": [
+    "ضمیر اسم کی جگہ آتا ہے۔",
+    "مثالیں: میں، ہم، تم، وہ، یہ۔",
+    "ضمیر سے جملہ چھوٹا اور خوبصورت بن جاتا ہے۔"
+  ],
+  "quiz": [
+    {
+      "question": "«علی کھیلتا ہے۔» میں اسم کی جگہ ضمیر لگائیں:",
+      "options": ["وہ کھیلتا ہے۔", "بلی کھیلتا ہے۔", "اچھا کھیلتا ہے۔"],
+      "answer_index": 0,
+      "explanation": "علی کی جگہ «وہ» آ سکتا ہے، اس لیے «وہ» ضمیر ہے۔"
+    },
+    {
+      "question": "ان میں سے ضمیر کون سا ہے؟",
+      "options": ["کتاب", "دوڑنا", "ہم"],
+      "answer_index": 2,
+      "explanation": "«ہم» اسموں کی جگہ آتا ہے، یہ ضمیر ہے۔"
+    },
+    {
+      "question": "ضمیر کسے کہتے ہیں؟",
+      "options": ["خوبی بتانے والے لفظ کو", "کام کے نام کو", "اسم کی جگہ آنے والے لفظ کو"],
+      "answer_index": 2,
+      "explanation": "جو لفظ اسم کی جگہ آئے وہ ضمیر ہے۔"
+    }
+  ]
+}
