@@ -8,7 +8,7 @@ Built for the *Generative AI for Education* course. The educational need: gramma
 
 > **Team:** Fariha Ali (539775) and Faizeh Javed (537550)
 > **Course / instructor:** Generative AI for Education, Dr Sohail Iqbal
-> **Demo video:** [Watch on YouTube](PASTE-YOUR-YOUTUBE-LINK-HERE) · **Slides:** [View the slides](PASTE-YOUR-SLIDES-LINK-HERE)
+> **Demo video:** [Watch on YouTube](https://www.youtube.com/watch?v=meStBg9aDDw) · **Slides:** [View the slides](https://drive.google.com/file/d/1DIBJA0G10KwGVkqLgsoTaermnnnnOQx2/view?usp=sharing)
 
 ---
 
